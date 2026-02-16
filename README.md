@@ -1,6 +1,6 @@
 # Inua Mkulima Subsidy Program
 
-A premium React + TypeScript application for managing agricultural subsidy programs. Built with Vite, React Router, and Tailwind CSS.
+Application for managing agricultural subsidy programs. Built with Vite, React Router, and Tailwind CSS.
 
 ## 🎯 Features
 
@@ -232,9 +232,7 @@ rm -rf node_modules package-lock.json
 npm install
 \`\`\`
 
-## 📞 Support
 
-For technical support, contact the development team.
 
 ---
 
